@@ -1,0 +1,11 @@
+/* Smooth scrolling container */
+.App {
+	overflow-x: hidden;
+	position: relative;
+}
+
+/* Remove any default margins */
+.App > * {
+	margin: 0;
+	padding: 0;
+}
